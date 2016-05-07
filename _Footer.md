@@ -1,0 +1,1 @@
+https://github.com/networksp1/stamps.wiki.git
